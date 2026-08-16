@@ -1,0 +1,7 @@
+[Unit]
+Description=Recordatorio de cumpleaños
+
+[Service]
+Type=oneshot
+EnvironmentFile=%h/.config/cumples.env
+ExecStart=%h/bin/cumples.py

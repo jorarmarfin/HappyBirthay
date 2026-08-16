@@ -1,0 +1,109 @@
+{
+  "familias": [
+    {
+      "id": "familia_1",
+      "nombre": "Familia Neily y Hernan",
+      "miembros": {
+        "padres": [
+          { "id": "p1_1", "name": "Neily",  "day": 21, "month": 12, "rol": "mama" },
+          { "id": "p1_2", "name": "Hernan", "day": null, "month": null, "rol": "papa" }
+        ],
+        "hijos": [
+          { "id": "h1_1", "name": "Abdiel Imanol",  "day": 15, "month": 1, "rol": "hijo" },
+          { "id": "h1_2", "name": "Hanna Victoria", "day": 1,  "month": 1, "rol": "hija" }
+        ]
+      },
+      "aniversario": "2013-11-01"
+    },
+    {
+      "id": "familia_2",
+      "nombre": "Familia Luis y Lucy",
+      "miembros": {
+        "padres": [
+          { "id": "p2_1", "name": "Luis", "day": 21, "month": 5, "rol": "papa" },
+          { "id": "p2_2", "name": "Lucy", "day": 28, "month": 1, "rol": "mama" }
+        ],
+        "hijos": [
+          { "id": "h2_1", "name": "Francisco", "day": 28, "month": 9, "rol": "hijo" }
+        ]
+      },
+      "aniversario": "2010-01-31"
+    },
+    {
+      "id": "familia_3",
+      "nombre": "Familia Rafael y Pilar",
+      "miembros": {
+        "padres": [
+          { "id": "p3_1", "name": "Rafael", "day": 8,  "month": 12, "rol": "papa" },
+          { "id": "p3_2", "name": "Pilar",  "day": 11, "month": 12, "rol": "mama" }
+        ],
+        "hijos": [
+          { "id": "h3_1", "name": "Jimena Pacheco",   "day": 17, "month": 10, "rol": "hija" },
+          { "id": "h3_2", "name": "Fabrizio Pacheco", "day": 3,  "month": 7,  "rol": "hijo" },
+          { "id": "h3_3", "name": "Sergio Pacheco",   "day": 28, "month": 3,  "rol": "hijo" }
+        ]
+      },
+      "aniversario": "2000-06-30"
+    },
+    {
+      "id": "familia_4",
+      "nombre": "Familia Rosa y William",
+      "miembros": {
+        "padres": [
+          { "id": "p4_1", "name": "William Luis", "day": 2,  "month": 11, "rol": "papa" },
+          { "id": "p4_2", "name": "Rosa",         "day": 19, "month": 3,  "rol": "mama" }
+        ],
+        "hijos": [
+          { "id": "h4_1", "name": "Bryan Cadenas",  "day": 25, "month": 2, "rol": "hijo" },
+          { "id": "h4_2", "name": "Pamela Cadenas", "day": 6,  "month": 3, "rol": "hija" }
+        ]
+      },
+      "aniversario": "1991-11-30"
+    },
+    {
+      "id": "familia_5",
+      "nombre": "Familia Mario y Olimpia",
+      "miembros": {
+        "padres": [
+          { "id": "p5_1", "name": "Mario",  "day": 16, "month": 11, "rol": "papa" },
+          { "id": "p5_2", "name": "Olimpia","day": 28, "month": 12, "rol": "mama" }
+        ],
+        "hijos": [
+          { "id": "h5_1", "name": "Mauricio Rodrigo", "day": 25, "month": 1, "rol": "hijo" },
+          { "id": "h5_2", "name": "Alessandro",       "day": 8,  "month": 8, "rol": "hijo" },
+          { "id": "h5_3", "name": "Gianluca",         "day": 22, "month": 5, "rol": "hijo" }
+        ]
+      },
+      "aniversario": "2001-10-27"
+    },
+    {
+      "id": "familia_6",
+      "nombre": "Familia Alfonso y July",
+      "miembros": {
+        "padres": [
+          { "id": "p6_1", "name": "Alfonso", "day": 17, "month": 3, "rol": "papa" },
+          { "id": "p6_2", "name": "July",    "day": 6,  "month": 9, "rol": "mama" }
+        ],
+        "hijos": [
+          { "id": "h6_1", "name": "Leonardo", "day": 26, "month": 12, "rol": "hijo" }
+        ]
+      },
+      "aniversario": "2008-04-20"
+    },
+    {
+      "id": "familia_7",
+      "nombre": "Familia Jose y Margareth",
+      "miembros": {
+        "padres": [
+          { "id": "p7_1", "name": "Jose Luis Morales",  "day": 13, "month": 10, "rol": "papa" },
+          { "id": "p7_2", "name": "Margareth Sanchez",  "day": 22, "month": 5,  "rol": "mama" }
+        ],
+        "hijos": [
+          { "id": "h7_1", "name": "Jenifer Morales",   "day": 5,  "month": 4,  "rol": "hija" },
+          { "id": "h7_2", "name": "Solanlli Morales",  "day": 20, "month": 2,  "rol": "hija" }
+        ]
+      },
+      "aniversario": null
+    }
+  ]
+}
